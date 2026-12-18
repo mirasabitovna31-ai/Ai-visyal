@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "ai_visyals",
+  "version": "${version}",
+  "name": "AI-Visyals",
+  "description": "Cyberpunk client HUD, visual controls and client performance profiles for Minecraft 1.21.4.",
+  "authors": ["AI-Visyals Team"],
+  "environment": "client",
+  "entrypoints": { "client": ["dev.aivisyals.client.AIVisyalsClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
